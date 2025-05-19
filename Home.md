@@ -1,1 +1,21 @@
-Welcome to the noterools wiki!
+# noterools / Not just Zotero tools
+
+欢迎来到 `noterools` 的 wiki，本 wiki 会向你介绍如何使用 `noterools`。
+
+- 使用指南：[Guide](guide)
+- API手册：[Reference](reference)
+
+## 这是什么？
+
+`noterools` 是一个帮助你优化 Zotero 插入的引用和参考文献表格式的 Python 包，它能够：
+
+- 为 Zotero 参考文献表中的每个文献创建书签。
+- 为 Zotero 的引用设置跳转到相应文献的超链接，并设置超链接的下划线格式。
+- 为 Zotero 的引用设置字体颜色。
+- 将 Zotero 的参考文献表中，不能被正确设置为斜体的期刊名称和出版商设置为斜体。
+- 为正文中的交叉引用设置字体颜色和粗细格式。
+- 将参考文献表中，表示页码范围的`-` (Unicode为`002D`) 修正为`–` (Unicode为`2013`)。
+- 为参考文献目录表中出现的链接添加超链接，并设置字体颜色和下划线格式。
+- **(实验性功能)** 帮助修改英文文献标题的大小写形式，支持三种形式：全部大写、所有单词首字母大写、仅句首首字母大写。
+- **(实验性功能)** 为 `(Author, Date)` 格式的文内引用添加上超链接（默认情况下只为 Date 添加）。
+
